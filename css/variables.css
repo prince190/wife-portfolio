@@ -1,0 +1,29 @@
+
+:root {
+    /* Background Colors */
+    --color-white: #FFFFFF;
+    --color-background: #F8F6F2;
+    --color-beige: #F1EBE2;
+
+    /* Text Colors */
+    --color-primary: #25354A;
+    --color-secondary: #666666;
+    --color-dark: #333333;
+
+    /* Accent */
+    --color-accent: #B99A76;
+    --color-accent-hover: #A98762;
+
+    /* Typography */
+    --font-primary: 'DM Sans', sans-serif;
+    --font-heading: 'Playfair Display', serif;
+
+    /* Layout */
+    --container-width: 1200px;
+    --section-spacing: 90px;
+
+    /* Effects */
+    --border-radius: 12px;
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    --transition: all 0.3s ease;
+}

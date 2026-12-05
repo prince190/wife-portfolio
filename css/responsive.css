@@ -1,0 +1,94 @@
+
+@media (max-width: 991px) {
+    :root {
+        --section-spacing: 65px;
+    }
+}
+
+@media (max-width: 767px) {
+    :root {
+        --section-spacing: 50px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        padding: 11px 20px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        padding-right: 12px;
+        text-align: center;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image-wrapper {
+        margin-top: 45px;
+    }
+
+    .about-section .section-title {
+        margin-bottom: 15px;
+    }
+
+    .timeline {
+        padding-left: 25px;
+    }
+
+    .timeline-item::before {
+        left: -25px;
+    }
+
+    .timeline-card {
+        padding: 20px;
+    }
+
+    .highlight-item {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .project-image img {
+        height: 220px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .achievement-card {
+        padding: 22px;
+    }
+
+    .contact-box {
+        padding: 40px 20px;
+    }
+
+    .site-footer {
+        padding: 25px 0;
+    }
+
+    .site-footer .col-md-6 + .col-md-6 {
+        margin-top: 15px;
+    }
+}
+
