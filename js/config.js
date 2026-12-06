@@ -83,7 +83,7 @@ const portfolioConfig = {
         { name: "Digital Teaching Aids", category: "Computer Skills" }
     ],
 
-    projects: [],
+    //projects: [],
 
     achievements: [
         {

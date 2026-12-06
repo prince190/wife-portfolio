@@ -90,7 +90,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         });
     });
-
+/*
     // PROJECTS SECTION
     document.getElementById("projects-list").innerHTML =
         portfolioConfig.projects.map(item => `
@@ -115,7 +115,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 </div>
             </div>
         `).join("");
-
+*/
 
     // ACHIEVEMENTS SECTION
     document.getElementById("achievements-list").innerHTML =
