@@ -4,7 +4,7 @@ const portfolioConfig = {
     designation: "Science Educator | CTET & PSTET Qualified",
     tagline: "Inspiring young minds through science, curiosity and meaningful learning.",
 
-    description: "Dedicated and enthusiastic Science educator with strong subject knowledge and CTET qualification. Aspiring to contribute to a reputed school through learner-centred and inclusive teaching practices.",
+    description: "I’m passionate about making Science simple, interesting, and meaningful. I believe every student learns differently, and the right guidance can turn curiosity into knowledge. Through engaging and student-centred teaching, I aim to make learning an enjoyable journey of discovery.",
 
     profileImage: "assets/images/profile.jpeg",
 
