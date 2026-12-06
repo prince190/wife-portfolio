@@ -57,6 +57,12 @@ const portfolioConfig = {
     ],
 
     experience: [
+    {
+        designation: "Private Tutor",
+        company: "Private Tuition",
+        duration: "5 Years",
+        description: "Provided personalized Science tutoring to students, focusing on building strong conceptual understanding, simplifying complex topics, clearing doubts, and improving academic confidence through individual attention and interactive learning."
+    },
         {
             designation: "Teaching Intern",
             company: "B.Ed. Teaching Internship",
